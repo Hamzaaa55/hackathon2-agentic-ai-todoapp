@@ -1,0 +1,53 @@
+# ============================================
+# AI Todo System - Python Dependencies
+# ============================================
+# Install with: pip install -r requirements.txt
+
+# ============================================
+# 🚀 Core Framework
+# ============================================
+fastapi>=0.109.0          # Web framework (async, fast, modern)
+uvicorn[standard]>=0.27.0 # ASGI server to run FastAPI
+python-multipart>=0.0.6   # File upload support
+
+# ============================================
+# 🗄️ Database & ORM
+# ============================================
+sqlmodel>=0.0.14          # SQLAlchemy + Pydantic in one
+asyncpg>=0.29.0           # Async PostgreSQL driver
+pgvector>=0.2.4           # Vector similarity search
+supabase>=2.3.0           # Supabase Python client
+
+# ============================================
+# ⚙️ Configuration
+# ============================================
+pydantic-settings>=2.1.0  # Settings management from .env
+python-dotenv>=1.0.0      # Load .env file
+
+# ============================================
+# 🤖 AI & LLMs
+# ============================================
+openai>=1.12.0            # OpenAI-compatible client (for NVIDIA)
+langchain>=0.1.0          # LLM framework
+langchain-openai>=0.0.5   # OpenAI integration
+langchain-core>=0.1.0     # Core abstractions
+
+# ============================================
+# 🎙️ Voice Processing
+# ============================================
+# faster-whisper>=0.10.0  # Local Whisper (install separately - needs CUDA)
+openai-whisper>=20231117  # Fallback Whisper
+
+# ============================================
+# ☁️ AWS
+# ============================================
+boto3>=1.34.0             # AWS SDK
+
+# ============================================
+# 🔧 Utilities
+# ============================================
+httpx>=0.26.0             # Async HTTP client
+python-jose[cryptography]>=3.3.0  # JWT handling
+passlib[bcrypt]>=1.7.4    # Password hashing
+slowapi>=0.1.9            # Rate limiting
+websockets>=12.0          # WebSocket support
